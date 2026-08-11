@@ -1,0 +1,25 @@
+# Local source and submission material
+source-material/
+*.docx
+*.odt
+*.pdf
+*.pptx
+*.mp4
+*.zip
+
+# Databases and local user data
+*.db
+*.db-shm
+*.db-wal
+*.sqlite
+*.sqlite3
+
+# Build and IDE state
+target/
+.idea/
+.vscode/
+*.iml
+.DS_Store
+*.swp
+~$*
+
